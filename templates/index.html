@@ -6,7 +6,9 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
         <meta name="description" content="" />
         <meta name="author" content="" />
-        <title>MyCV Kaan Sahir</title>
+        <title>{{ site_title }}</title>
+        <meta name="keywords" content={{ site_keywords }}>
+
         <link rel="icon" type="image/x-icon" href="../static/assets/img/favicon.ico" />
         <!-- Font Awesome icons (free version)-->
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
@@ -23,6 +25,7 @@
                 <span class="d-block d-lg-none"> Kaan Sahir</span>
                 <span class="d-none d-lg-block"> <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="{% static 'assets/img/profile.jpeg' %}" alt="..."/> </span>
             </a>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="navbar-nav">
@@ -41,14 +44,14 @@
             <section class="resume-section" id="about">
                 <div class="resume-section-content">
                     <h1 class="mb-0">
-                         Ömer Kaan
-                        <span class="text-primary">Sahir</span>
+                         {{ first_name }}
+                        <span class="text-primary">{{ last_name }}</span>
                     </h1>
                     <div class="subheading mb-5">
-                        Istanbul/Türkiye · (535) 105-9318·
-                        <a href="mailto:name@email.com">omerkaan.sahir@stu.pirireis.edu.tr</a>
+                        {{ location }}· {{ phone }}·
+                       <a href="mailto:kagoszn@gmail.com">{{ mail }}</a>
                     </div>
-                    <p class="lead mb-5">I am experienced in leveraging agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition.</p>
+                    <p class="lead mb-5"> {{ about_me }}</p>
                     <div class="social-icons">
                         <a class="social-icon" href="#!"><i class="fab fa-linkedin-in"></i></a>
                         <a class="social-icon" href="#!"><i class="fab fa-github"></i></a>
